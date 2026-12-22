@@ -14,6 +14,11 @@ Compatibilité :
 -Toute version de Windows 
 -Jeu Unity avec Unityplayer.dll
 
+Incompatibilité :
+-Jeu Unity sans unityplayer.dll
+-Linux (Pour l'instant)
+-Jeu Unity en 32bits 
+
 Depandace :
 Aucun
 
@@ -28,4 +33,4 @@ Pour l'instant le code source est compilable
 avec msvc et mingw w64, vous pouviez télécharger
 le code source et le modifier ou le compiler et
 faire le build de votre binaire (32 bits ou
-64 bits).
+64 bits) ou un binaire pour linux par exemple.
